@@ -1,0 +1,13 @@
+tensorflow
+spektral 
+pandas
+imbalanced-learn
+scikit-learn
+ipykernel
+kaggle
+streamlit
+streamlit-option-menu
+streamlit-lottie
+matplotlib
+seaborn
+xgboost
